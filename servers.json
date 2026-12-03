@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://motels-discover-tech-foods.trycloudflare.com"
+  "https://showing-alberta-suffered-theaters.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://motels-discover-tech-foods.trycloudflare.com",
+   "url": "https://showing-alberta-suffered-theaters.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-03 00:43:28"
+   "atualizado": "2026-12-03 03:51:04"
   }
  },
- "atualizado": "2026-12-03 00:43:28"
+ "atualizado": "2026-12-03 03:51:04"
 }
