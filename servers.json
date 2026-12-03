@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://meaningful-printer-gerald-identify.trycloudflare.com"
+  "https://super-firmware-utah-ashley.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://meaningful-printer-gerald-identify.trycloudflare.com",
+   "url": "https://super-firmware-utah-ashley.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-03 13:29:31"
+   "atualizado": "2026-12-03 13:31:11"
   }
  },
- "atualizado": "2026-12-03 13:29:31"
+ "atualizado": "2026-12-03 13:31:11"
 }
