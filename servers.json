@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://sequence-souls-employer-brooks.trycloudflare.com"
+  "https://sofa-cnet-involved-northern.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://sequence-souls-employer-brooks.trycloudflare.com",
+   "url": "https://sofa-cnet-involved-northern.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-03 13:33:33"
+   "atualizado": "2026-12-03 13:34:29"
   }
  },
- "atualizado": "2026-12-03 13:33:33"
+ "atualizado": "2026-12-03 13:34:29"
 }
