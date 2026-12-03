@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://sofa-cnet-involved-northern.trycloudflare.com"
+  "https://derived-thou-matter-etc.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://sofa-cnet-involved-northern.trycloudflare.com",
+   "url": "https://derived-thou-matter-etc.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-03 13:34:29"
+   "atualizado": "2026-12-03 22:09:49"
   }
  },
- "atualizado": "2026-12-03 13:34:29"
+ "atualizado": "2026-12-03 22:09:49"
 }
