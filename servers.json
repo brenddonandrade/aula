@@ -1,6 +1,13 @@
 {
  "servers": [
-  "https://eagles-allen-sending-think.trycloudflare.com"
+  "https://motels-discover-tech-foods.trycloudflare.com"
  ],
- "atualizado": "2026-12-03 00:17:49"
+ "nodes": {
+  "casa": {
+   "url": "https://motels-discover-tech-foods.trycloudflare.com",
+   "priority": 1,
+   "atualizado": "2026-12-03 00:43:28"
+  }
+ },
+ "atualizado": "2026-12-03 00:43:28"
 }
