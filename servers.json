@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://super-firmware-utah-ashley.trycloudflare.com"
+  "https://sequence-souls-employer-brooks.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://super-firmware-utah-ashley.trycloudflare.com",
+   "url": "https://sequence-souls-employer-brooks.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-03 13:31:11"
+   "atualizado": "2026-12-03 13:33:33"
   }
  },
- "atualizado": "2026-12-03 13:31:11"
+ "atualizado": "2026-12-03 13:33:33"
 }
