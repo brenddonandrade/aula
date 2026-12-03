@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://suits-drama-penguin-breeding.trycloudflare.com"
+  "https://samples-novel-coding-complicated.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://suits-drama-penguin-breeding.trycloudflare.com",
+   "url": "https://samples-novel-coding-complicated.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-03 11:17:07"
+   "atualizado": "2026-12-03 13:18:50"
   }
  },
- "atualizado": "2026-12-03 11:17:07"
+ "atualizado": "2026-12-03 13:18:50"
 }
