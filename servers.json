@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://samples-novel-coding-complicated.trycloudflare.com"
+  "https://meaningful-printer-gerald-identify.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://samples-novel-coding-complicated.trycloudflare.com",
+   "url": "https://meaningful-printer-gerald-identify.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-03 13:18:50"
+   "atualizado": "2026-12-03 13:29:31"
   }
  },
- "atualizado": "2026-12-03 13:18:50"
+ "atualizado": "2026-12-03 13:29:31"
 }
