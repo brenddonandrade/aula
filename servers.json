@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://nominations-railroad-cigarette-query.trycloudflare.com"
+  "https://lime-quad-equation-waiting.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://nominations-railroad-cigarette-query.trycloudflare.com",
+   "url": "https://lime-quad-equation-waiting.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-04 01:27:22"
+   "atualizado": "2026-12-04 03:00:23"
   }
  },
- "atualizado": "2026-12-04 01:27:22"
+ "atualizado": "2026-12-04 03:00:23"
 }
