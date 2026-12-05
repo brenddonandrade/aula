@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://demonstrate-strongly-simplified-sponsored.trycloudflare.com"
+  "https://marco-libraries-saints-tuesday.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://demonstrate-strongly-simplified-sponsored.trycloudflare.com",
+   "url": "https://marco-libraries-saints-tuesday.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-04 10:06:28"
+   "atualizado": "2026-12-05 02:25:35"
   }
  },
- "atualizado": "2026-12-04 10:06:28"
+ "atualizado": "2026-12-05 02:25:35"
 }
