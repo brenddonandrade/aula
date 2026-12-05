@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://marco-libraries-saints-tuesday.trycloudflare.com"
+  "https://camcorder-stories-accordance-ion.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://marco-libraries-saints-tuesday.trycloudflare.com",
+   "url": "https://camcorder-stories-accordance-ion.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-05 02:25:35"
+   "atualizado": "2026-12-05 03:00:20"
   }
  },
- "atualizado": "2026-12-05 02:25:35"
+ "atualizado": "2026-12-05 03:00:20"
 }
