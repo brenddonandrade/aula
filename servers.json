@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://camcorder-stories-accordance-ion.trycloudflare.com"
+  "https://lender-metro-electro-rachel.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://camcorder-stories-accordance-ion.trycloudflare.com",
+   "url": "https://lender-metro-electro-rachel.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-05 03:00:20"
+   "atualizado": "2026-12-06 03:00:07"
   }
  },
- "atualizado": "2026-12-05 03:00:20"
+ "atualizado": "2026-12-06 03:00:07"
 }
