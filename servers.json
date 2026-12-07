@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://lender-metro-electro-rachel.trycloudflare.com"
+  "https://amanda-varying-iii-helpful.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://lender-metro-electro-rachel.trycloudflare.com",
+   "url": "https://amanda-varying-iii-helpful.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-06 03:00:07"
+   "atualizado": "2026-12-07 03:00:24"
   }
  },
- "atualizado": "2026-12-06 03:00:07"
+ "atualizado": "2026-12-07 03:00:24"
 }
