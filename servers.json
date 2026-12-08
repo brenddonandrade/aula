@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://amanda-varying-iii-helpful.trycloudflare.com"
+  "https://del-ddr-graduated-marks.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://amanda-varying-iii-helpful.trycloudflare.com",
+   "url": "https://del-ddr-graduated-marks.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-07 03:00:24"
+   "atualizado": "2026-12-08 01:12:01"
   }
  },
- "atualizado": "2026-12-07 03:00:24"
+ "atualizado": "2026-12-08 01:12:01"
 }
