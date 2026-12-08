@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://regarded-institutions-cases-recall.trycloudflare.com"
+  "https://study-electoral-relating-competent.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://regarded-institutions-cases-recall.trycloudflare.com",
+   "url": "https://study-electoral-relating-competent.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-08 01:54:46"
+   "atualizado": "2026-12-08 02:24:04"
   }
  },
- "atualizado": "2026-12-08 01:54:46"
+ "atualizado": "2026-12-08 02:24:04"
 }
