@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://study-electoral-relating-competent.trycloudflare.com"
+  "https://nasa-oliver-phpbb-enable.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://study-electoral-relating-competent.trycloudflare.com",
+   "url": "https://nasa-oliver-phpbb-enable.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-08 02:24:04"
+   "atualizado": "2026-12-08 03:00:46"
   }
  },
- "atualizado": "2026-12-08 02:24:04"
+ "atualizado": "2026-12-08 03:00:46"
 }
