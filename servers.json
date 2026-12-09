@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://paperbacks-ships-denied-arthritis.trycloudflare.com"
+  "https://drill-brake-regime-something.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://paperbacks-ships-denied-arthritis.trycloudflare.com",
+   "url": "https://drill-brake-regime-something.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 15:36:24"
+   "atualizado": "2026-12-09 15:42:12"
   }
  },
- "atualizado": "2026-12-09 15:36:24"
+ "atualizado": "2026-12-09 15:42:12"
 }
