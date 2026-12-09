@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://road-dad-enters-constraints.trycloudflare.com"
+  "https://jefferson-projected-bigger-offices.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://road-dad-enters-constraints.trycloudflare.com",
+   "url": "https://jefferson-projected-bigger-offices.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 19:25:39"
+   "atualizado": "2026-12-09 19:28:21"
   }
  },
- "atualizado": "2026-12-09 19:25:39"
+ "atualizado": "2026-12-09 19:28:21"
 }
