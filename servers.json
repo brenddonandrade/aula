@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://inches-briefs-screen-aus.trycloudflare.com"
+  "https://pitch-properly-trained-penetration.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://inches-briefs-screen-aus.trycloudflare.com",
+   "url": "https://pitch-properly-trained-penetration.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 23:41:53"
+   "atualizado": "2026-12-09 23:53:35"
   }
  },
- "atualizado": "2026-12-09 23:41:53"
+ "atualizado": "2026-12-09 23:53:35"
 }
