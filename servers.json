@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://touch-birthday-vatican-perfume.trycloudflare.com"
+  "https://accidents-washing-charging-historic.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://touch-birthday-vatican-perfume.trycloudflare.com",
+   "url": "https://accidents-washing-charging-historic.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 16:23:13"
+   "atualizado": "2026-12-09 16:28:45"
   }
  },
- "atualizado": "2026-12-09 16:23:13"
+ "atualizado": "2026-12-09 16:28:45"
 }
