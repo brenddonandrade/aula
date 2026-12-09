@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://implemented-bottles-sierra-refuse.trycloudflare.com"
+  "https://inches-briefs-screen-aus.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://implemented-bottles-sierra-refuse.trycloudflare.com",
+   "url": "https://inches-briefs-screen-aus.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 23:34:58"
+   "atualizado": "2026-12-09 23:41:53"
   }
  },
- "atualizado": "2026-12-09 23:34:58"
+ "atualizado": "2026-12-09 23:41:53"
 }
