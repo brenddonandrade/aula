@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://rug-closest-smithsonian-subtle.trycloudflare.com"
+  "https://ala-vehicle-tri-echo.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://rug-closest-smithsonian-subtle.trycloudflare.com",
+   "url": "https://ala-vehicle-tri-echo.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 17:00:12"
+   "atualizado": "2026-12-09 17:10:23"
   }
  },
- "atualizado": "2026-12-09 17:00:12"
+ "atualizado": "2026-12-09 17:10:23"
 }
