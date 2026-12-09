@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://novel-cancel-beth-richards.trycloudflare.com"
+  "https://stayed-powered-outer-lately.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://novel-cancel-beth-richards.trycloudflare.com",
+   "url": "https://stayed-powered-outer-lately.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 18:31:08"
+   "atualizado": "2026-12-09 18:34:25"
   }
  },
- "atualizado": "2026-12-09 18:31:08"
+ "atualizado": "2026-12-09 18:34:25"
 }
