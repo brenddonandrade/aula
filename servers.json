@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://routines-procurement-supplier-majority.trycloudflare.com"
+  "https://baseball-london-enabling-indicated.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://routines-procurement-supplier-majority.trycloudflare.com",
+   "url": "https://baseball-london-enabling-indicated.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 14:32:21"
+   "atualizado": "2026-12-09 14:53:37"
   }
  },
- "atualizado": "2026-12-09 14:32:21"
+ "atualizado": "2026-12-09 14:53:37"
 }
