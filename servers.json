@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://algebra-moses-monitoring-lake.trycloudflare.com"
+  "https://kinase-optimum-mod-spelling.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://algebra-moses-monitoring-lake.trycloudflare.com",
+   "url": "https://kinase-optimum-mod-spelling.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 18:47:02"
+   "atualizado": "2026-12-09 18:52:41"
   }
  },
- "atualizado": "2026-12-09 18:47:02"
+ "atualizado": "2026-12-09 18:52:41"
 }
