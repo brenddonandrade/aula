@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://moments-checklist-valium-density.trycloudflare.com"
+  "https://touch-birthday-vatican-perfume.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://moments-checklist-valium-density.trycloudflare.com",
+   "url": "https://touch-birthday-vatican-perfume.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 16:05:49"
+   "atualizado": "2026-12-09 16:23:13"
   }
  },
- "atualizado": "2026-12-09 16:05:49"
+ "atualizado": "2026-12-09 16:23:13"
 }
