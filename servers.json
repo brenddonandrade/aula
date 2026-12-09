@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://bow-dan-nevada-contributed.trycloudflare.com"
+  "https://comic-operations-sisters-resources.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://bow-dan-nevada-contributed.trycloudflare.com",
+   "url": "https://comic-operations-sisters-resources.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 19:43:09"
+   "atualizado": "2026-12-09 19:55:12"
   }
  },
- "atualizado": "2026-12-09 19:43:09"
+ "atualizado": "2026-12-09 19:55:12"
 }
