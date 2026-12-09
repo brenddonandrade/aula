@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://hiking-visual-palmer-nat.trycloudflare.com"
+  "https://bailey-lyrics-permanent-student.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://hiking-visual-palmer-nat.trycloudflare.com",
+   "url": "https://bailey-lyrics-permanent-student.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 18:36:29"
+   "atualizado": "2026-12-09 18:40:43"
   }
  },
- "atualizado": "2026-12-09 18:36:29"
+ "atualizado": "2026-12-09 18:40:43"
 }
