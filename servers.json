@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://assigned-universities-destinations-need.trycloudflare.com"
+  "https://shares-concentrations-advocacy-brochures.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://assigned-universities-destinations-need.trycloudflare.com",
+   "url": "https://shares-concentrations-advocacy-brochures.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 18:26:16"
+   "atualizado": "2026-12-09 18:29:10"
   }
  },
- "atualizado": "2026-12-09 18:26:16"
+ "atualizado": "2026-12-09 18:29:10"
 }
