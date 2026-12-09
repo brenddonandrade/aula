@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://storm-mountains-best-someone.trycloudflare.com"
+  "https://moments-checklist-valium-density.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://storm-mountains-best-someone.trycloudflare.com",
+   "url": "https://moments-checklist-valium-density.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 15:48:37"
+   "atualizado": "2026-12-09 16:05:49"
   }
  },
- "atualizado": "2026-12-09 15:48:37"
+ "atualizado": "2026-12-09 16:05:49"
 }
