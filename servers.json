@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://bailey-lyrics-permanent-student.trycloudflare.com"
+  "https://algebra-moses-monitoring-lake.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://bailey-lyrics-permanent-student.trycloudflare.com",
+   "url": "https://algebra-moses-monitoring-lake.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 18:40:43"
+   "atualizado": "2026-12-09 18:47:02"
   }
  },
- "atualizado": "2026-12-09 18:40:43"
+ "atualizado": "2026-12-09 18:47:02"
 }
