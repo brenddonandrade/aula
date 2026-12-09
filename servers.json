@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://breeds-infrastructure-pets-monkey.trycloudflare.com"
+  "https://struct-memories-plastics-hub.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://breeds-infrastructure-pets-monkey.trycloudflare.com",
+   "url": "https://struct-memories-plastics-hub.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 16:49:37"
+   "atualizado": "2026-12-09 16:53:27"
   }
  },
- "atualizado": "2026-12-09 16:49:37"
+ "atualizado": "2026-12-09 16:53:27"
 }
