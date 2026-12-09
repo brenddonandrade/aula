@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://comic-operations-sisters-resources.trycloudflare.com"
+  "https://commonwealth-pendant-undo-all.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://comic-operations-sisters-resources.trycloudflare.com",
+   "url": "https://commonwealth-pendant-undo-all.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 19:55:12"
+   "atualizado": "2026-12-09 20:24:16"
   }
  },
- "atualizado": "2026-12-09 19:55:12"
+ "atualizado": "2026-12-09 20:24:16"
 }
