@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://lift-payday-phone-tile.trycloudflare.com"
+  "https://routines-procurement-supplier-majority.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://lift-payday-phone-tile.trycloudflare.com",
+   "url": "https://routines-procurement-supplier-majority.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 03:00:29"
+   "atualizado": "2026-12-09 14:32:21"
   }
  },
- "atualizado": "2026-12-09 03:00:29"
+ "atualizado": "2026-12-09 14:32:21"
 }
