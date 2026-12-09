@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://goals-flu-allow-indicated.trycloudflare.com"
+  "https://bow-dan-nevada-contributed.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://goals-flu-allow-indicated.trycloudflare.com",
+   "url": "https://bow-dan-nevada-contributed.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 19:38:23"
+   "atualizado": "2026-12-09 19:43:09"
   }
  },
- "atualizado": "2026-12-09 19:38:23"
+ "atualizado": "2026-12-09 19:43:09"
 }
