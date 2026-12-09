@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://shares-concentrations-advocacy-brochures.trycloudflare.com"
+  "https://novel-cancel-beth-richards.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://shares-concentrations-advocacy-brochures.trycloudflare.com",
+   "url": "https://novel-cancel-beth-richards.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 18:29:10"
+   "atualizado": "2026-12-09 18:31:08"
   }
  },
- "atualizado": "2026-12-09 18:29:10"
+ "atualizado": "2026-12-09 18:31:08"
 }
