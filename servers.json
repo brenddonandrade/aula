@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://next-encounter-characters-ana.trycloudflare.com"
+  "https://proved-feb-phones-dental.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://next-encounter-characters-ana.trycloudflare.com",
+   "url": "https://proved-feb-phones-dental.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 15:05:17"
+   "atualizado": "2026-12-09 15:14:28"
   }
  },
- "atualizado": "2026-12-09 15:05:17"
+ "atualizado": "2026-12-09 15:14:28"
 }
