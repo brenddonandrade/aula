@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://regulation-dose-venues-porter.trycloudflare.com"
+  "https://storm-mountains-best-someone.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://regulation-dose-venues-porter.trycloudflare.com",
+   "url": "https://storm-mountains-best-someone.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 15:44:55"
+   "atualizado": "2026-12-09 15:48:37"
   }
  },
- "atualizado": "2026-12-09 15:44:55"
+ "atualizado": "2026-12-09 15:48:37"
 }
