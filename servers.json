@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://cement-specialty-venture-proposed.trycloudflare.com"
+  "https://processor-want-extraction-portable.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://cement-specialty-venture-proposed.trycloudflare.com",
+   "url": "https://processor-want-extraction-portable.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 17:14:21"
+   "atualizado": "2026-12-09 17:19:42"
   }
  },
- "atualizado": "2026-12-09 17:14:21"
+ "atualizado": "2026-12-09 17:19:42"
 }
