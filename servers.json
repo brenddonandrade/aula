@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://characterization-rebound-delayed-flows.trycloudflare.com"
+  "https://road-dad-enters-constraints.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://characterization-rebound-delayed-flows.trycloudflare.com",
+   "url": "https://road-dad-enters-constraints.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 19:20:57"
+   "atualizado": "2026-12-09 19:25:39"
   }
  },
- "atualizado": "2026-12-09 19:20:57"
+ "atualizado": "2026-12-09 19:25:39"
 }
