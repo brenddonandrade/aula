@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://bread-sir-honest-string.trycloudflare.com"
+  "https://breeds-infrastructure-pets-monkey.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://bread-sir-honest-string.trycloudflare.com",
+   "url": "https://breeds-infrastructure-pets-monkey.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 16:44:30"
+   "atualizado": "2026-12-09 16:49:37"
   }
  },
- "atualizado": "2026-12-09 16:44:30"
+ "atualizado": "2026-12-09 16:49:37"
 }
