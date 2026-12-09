@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://accidents-washing-charging-historic.trycloudflare.com"
+  "https://music-ribbon-elizabeth-unfortunately.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://accidents-washing-charging-historic.trycloudflare.com",
+   "url": "https://music-ribbon-elizabeth-unfortunately.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 16:28:45"
+   "atualizado": "2026-12-09 16:31:31"
   }
  },
- "atualizado": "2026-12-09 16:28:45"
+ "atualizado": "2026-12-09 16:31:31"
 }
