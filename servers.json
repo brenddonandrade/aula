@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://stock-michigan-sufficiently-untitled.trycloudflare.com"
+  "https://bread-sir-honest-string.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://stock-michigan-sufficiently-untitled.trycloudflare.com",
+   "url": "https://bread-sir-honest-string.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 16:39:16"
+   "atualizado": "2026-12-09 16:44:30"
   }
  },
- "atualizado": "2026-12-09 16:39:16"
+ "atualizado": "2026-12-09 16:44:30"
 }
