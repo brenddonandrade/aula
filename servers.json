@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://speaks-modular-loc-times.trycloudflare.com"
+  "https://characterization-rebound-delayed-flows.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://speaks-modular-loc-times.trycloudflare.com",
+   "url": "https://characterization-rebound-delayed-flows.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 19:14:40"
+   "atualizado": "2026-12-09 19:20:57"
   }
  },
- "atualizado": "2026-12-09 19:14:40"
+ "atualizado": "2026-12-09 19:20:57"
 }
