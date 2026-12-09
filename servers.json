@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://ala-vehicle-tri-echo.trycloudflare.com"
+  "https://cement-specialty-venture-proposed.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://ala-vehicle-tri-echo.trycloudflare.com",
+   "url": "https://cement-specialty-venture-proposed.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 17:10:23"
+   "atualizado": "2026-12-09 17:14:21"
   }
  },
- "atualizado": "2026-12-09 17:10:23"
+ "atualizado": "2026-12-09 17:14:21"
 }
