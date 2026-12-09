@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://music-ribbon-elizabeth-unfortunately.trycloudflare.com"
+  "https://stock-michigan-sufficiently-untitled.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://music-ribbon-elizabeth-unfortunately.trycloudflare.com",
+   "url": "https://stock-michigan-sufficiently-untitled.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 16:31:31"
+   "atualizado": "2026-12-09 16:39:16"
   }
  },
- "atualizado": "2026-12-09 16:31:31"
+ "atualizado": "2026-12-09 16:39:16"
 }
