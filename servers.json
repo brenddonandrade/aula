@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://processor-want-extraction-portable.trycloudflare.com"
+  "https://beneficial-pest-site-discussion.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://processor-want-extraction-portable.trycloudflare.com",
+   "url": "https://beneficial-pest-site-discussion.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 17:19:42"
+   "atualizado": "2026-12-09 17:52:46"
   }
  },
- "atualizado": "2026-12-09 17:19:42"
+ "atualizado": "2026-12-09 17:52:46"
 }
