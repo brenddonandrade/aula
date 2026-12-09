@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://easter-swaziland-pharmaceutical-earnings.trycloudflare.com"
+  "https://next-encounter-characters-ana.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://easter-swaziland-pharmaceutical-earnings.trycloudflare.com",
+   "url": "https://next-encounter-characters-ana.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 15:02:44"
+   "atualizado": "2026-12-09 15:05:17"
   }
  },
- "atualizado": "2026-12-09 15:02:44"
+ "atualizado": "2026-12-09 15:05:17"
 }
