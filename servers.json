@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://struct-memories-plastics-hub.trycloudflare.com"
+  "https://rug-closest-smithsonian-subtle.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://struct-memories-plastics-hub.trycloudflare.com",
+   "url": "https://rug-closest-smithsonian-subtle.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 16:53:27"
+   "atualizado": "2026-12-09 17:00:12"
   }
  },
- "atualizado": "2026-12-09 16:53:27"
+ "atualizado": "2026-12-09 17:00:12"
 }
