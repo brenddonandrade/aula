@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://stayed-powered-outer-lately.trycloudflare.com"
+  "https://hiking-visual-palmer-nat.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://stayed-powered-outer-lately.trycloudflare.com",
+   "url": "https://hiking-visual-palmer-nat.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 18:34:25"
+   "atualizado": "2026-12-09 18:36:29"
   }
  },
- "atualizado": "2026-12-09 18:34:25"
+ "atualizado": "2026-12-09 18:36:29"
 }
