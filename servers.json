@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://addressed-comic-soap-subdivision.trycloudflare.com"
+  "https://briefs-group-doctors-wood.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://addressed-comic-soap-subdivision.trycloudflare.com",
+   "url": "https://briefs-group-doctors-wood.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 23:26:40"
+   "atualizado": "2026-12-09 23:29:37"
   }
  },
- "atualizado": "2026-12-09 23:26:40"
+ "atualizado": "2026-12-09 23:29:37"
 }
