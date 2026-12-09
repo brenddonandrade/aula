@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://jefferson-projected-bigger-offices.trycloudflare.com"
+  "https://goals-flu-allow-indicated.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://jefferson-projected-bigger-offices.trycloudflare.com",
+   "url": "https://goals-flu-allow-indicated.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 19:28:21"
+   "atualizado": "2026-12-09 19:38:23"
   }
  },
- "atualizado": "2026-12-09 19:28:21"
+ "atualizado": "2026-12-09 19:38:23"
 }
