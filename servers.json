@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://tooth-gel-files-barbie.trycloudflare.com"
+  "https://tuning-maritime-combine-upc.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://tooth-gel-files-barbie.trycloudflare.com",
+   "url": "https://tuning-maritime-combine-upc.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 19:01:28"
+   "atualizado": "2026-12-09 19:08:43"
   }
  },
- "atualizado": "2026-12-09 19:01:28"
+ "atualizado": "2026-12-09 19:08:43"
 }
