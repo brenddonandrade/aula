@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://twins-mileage-associates-touring.trycloudflare.com"
+  "https://compatibility-decrease-exp-exactly.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://twins-mileage-associates-touring.trycloudflare.com",
+   "url": "https://compatibility-decrease-exp-exactly.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 18:01:37"
+   "atualizado": "2026-12-09 18:05:05"
   }
  },
- "atualizado": "2026-12-09 18:01:37"
+ "atualizado": "2026-12-09 18:05:05"
 }
