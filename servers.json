@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://drill-brake-regime-something.trycloudflare.com"
+  "https://regulation-dose-venues-porter.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://drill-brake-regime-something.trycloudflare.com",
+   "url": "https://regulation-dose-venues-porter.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 15:42:12"
+   "atualizado": "2026-12-09 15:44:55"
   }
  },
- "atualizado": "2026-12-09 15:42:12"
+ "atualizado": "2026-12-09 15:44:55"
 }
