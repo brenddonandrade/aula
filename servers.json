@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://layout-las-avon-venture.trycloudflare.com"
+  "https://assigned-universities-destinations-need.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://layout-las-avon-venture.trycloudflare.com",
+   "url": "https://assigned-universities-destinations-need.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 18:18:01"
+   "atualizado": "2026-12-09 18:26:16"
   }
  },
- "atualizado": "2026-12-09 18:18:01"
+ "atualizado": "2026-12-09 18:26:16"
 }
