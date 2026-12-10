@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://powerpoint-requirement-basket-sending.trycloudflare.com"
+  "https://retailer-fotos-psychological-praise.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://powerpoint-requirement-basket-sending.trycloudflare.com",
+   "url": "https://retailer-fotos-psychological-praise.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-10 02:13:06"
+   "atualizado": "2026-12-10 03:00:14"
   }
  },
- "atualizado": "2026-12-10 02:13:06"
+ "atualizado": "2026-12-10 03:00:14"
 }
