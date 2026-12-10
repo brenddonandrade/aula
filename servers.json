@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://effort-response-jelsoft-con.trycloudflare.com"
+  "https://motion-smtp-finest-stuart.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://effort-response-jelsoft-con.trycloudflare.com",
+   "url": "https://motion-smtp-finest-stuart.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-10 00:42:06"
+   "atualizado": "2026-12-10 00:43:22"
   }
  },
- "atualizado": "2026-12-10 00:42:06"
+ "atualizado": "2026-12-10 00:43:22"
 }
