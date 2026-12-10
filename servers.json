@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://motion-smtp-finest-stuart.trycloudflare.com"
+  "https://powerpoint-requirement-basket-sending.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://motion-smtp-finest-stuart.trycloudflare.com",
+   "url": "https://powerpoint-requirement-basket-sending.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-10 00:43:22"
+   "atualizado": "2026-12-10 02:13:06"
   }
  },
- "atualizado": "2026-12-10 00:43:22"
+ "atualizado": "2026-12-10 02:13:06"
 }
