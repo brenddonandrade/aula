@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://pitch-properly-trained-penetration.trycloudflare.com"
+  "https://effort-response-jelsoft-con.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://pitch-properly-trained-penetration.trycloudflare.com",
+   "url": "https://effort-response-jelsoft-con.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-09 23:53:35"
+   "atualizado": "2026-12-10 00:42:06"
   }
  },
- "atualizado": "2026-12-09 23:53:35"
+ "atualizado": "2026-12-10 00:42:06"
 }
