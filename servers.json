@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://pre-rider-luther-futures.trycloudflare.com"
+  "https://powered-pittsburgh-tennis-sit.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://pre-rider-luther-futures.trycloudflare.com",
+   "url": "https://powered-pittsburgh-tennis-sit.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-12 03:02:35"
+   "atualizado": "2026-12-12 20:46:44"
   }
  },
- "atualizado": "2026-12-12 03:02:35"
+ "atualizado": "2026-12-12 20:46:44"
 }
