@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://powered-pittsburgh-tennis-sit.trycloudflare.com"
+  "https://mix-full-traveller-ohio.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://powered-pittsburgh-tennis-sit.trycloudflare.com",
+   "url": "https://mix-full-traveller-ohio.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-12 20:46:44"
+   "atualizado": "2026-12-12 20:49:09"
   }
  },
- "atualizado": "2026-12-12 20:46:44"
+ "atualizado": "2026-12-12 20:49:09"
 }
