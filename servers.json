@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://mix-full-traveller-ohio.trycloudflare.com"
+  "https://moon-assignments-cycle-moisture.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://mix-full-traveller-ohio.trycloudflare.com",
+   "url": "https://moon-assignments-cycle-moisture.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-12 20:49:09"
+   "atualizado": "2026-12-12 20:50:04"
   }
  },
- "atualizado": "2026-12-12 20:49:09"
+ "atualizado": "2026-12-12 20:50:04"
 }
