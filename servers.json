@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://retailer-fotos-psychological-praise.trycloudflare.com"
+  "https://pre-rider-luther-futures.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://retailer-fotos-psychological-praise.trycloudflare.com",
+   "url": "https://pre-rider-luther-futures.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-10 03:00:14"
+   "atualizado": "2026-12-12 03:02:35"
   }
  },
- "atualizado": "2026-12-10 03:00:14"
+ "atualizado": "2026-12-12 03:02:35"
 }
