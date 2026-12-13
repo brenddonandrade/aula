@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://moon-assignments-cycle-moisture.trycloudflare.com"
+  "https://open-byte-ata-ethics.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://moon-assignments-cycle-moisture.trycloudflare.com",
+   "url": "https://open-byte-ata-ethics.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-12 20:50:04"
+   "atualizado": "2026-12-13 03:00:18"
   }
  },
- "atualizado": "2026-12-12 20:50:04"
+ "atualizado": "2026-12-13 03:00:18"
 }
