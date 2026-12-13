@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://open-byte-ata-ethics.trycloudflare.com"
+  "https://copper-podcast-runs-barriers.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://open-byte-ata-ethics.trycloudflare.com",
+   "url": "https://copper-podcast-runs-barriers.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-13 03:00:18"
+   "atualizado": "2026-12-13 13:32:53"
   }
  },
- "atualizado": "2026-12-13 03:00:18"
+ "atualizado": "2026-12-13 13:32:53"
 }
