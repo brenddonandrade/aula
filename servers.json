@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://copper-podcast-runs-barriers.trycloudflare.com"
+  "https://alliance-austin-evident-session.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://copper-podcast-runs-barriers.trycloudflare.com",
+   "url": "https://alliance-austin-evident-session.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-13 13:32:53"
+   "atualizado": "2026-12-14 03:00:35"
   }
  },
- "atualizado": "2026-12-13 13:32:53"
+ "atualizado": "2026-12-14 03:00:35"
 }
