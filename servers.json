@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://active-connect-supervisors-fonts.trycloudflare.com"
+  "https://governor-allied-seasons-southeast.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://active-connect-supervisors-fonts.trycloudflare.com",
+   "url": "https://governor-allied-seasons-southeast.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-15 02:23:35"
+   "atualizado": "2026-12-15 03:00:22"
   }
  },
- "atualizado": "2026-12-15 02:23:35"
+ "atualizado": "2026-12-15 03:00:22"
 }
