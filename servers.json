@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://governor-allied-seasons-southeast.trycloudflare.com"
+  "https://referring-promotions-atlanta-seas.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://governor-allied-seasons-southeast.trycloudflare.com",
+   "url": "https://referring-promotions-atlanta-seas.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-15 03:00:22"
+   "atualizado": "2026-12-15 09:41:49"
   }
  },
- "atualizado": "2026-12-15 03:00:22"
+ "atualizado": "2026-12-15 09:41:49"
 }
