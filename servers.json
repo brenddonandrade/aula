@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://regulations-wires-victorian-procedure.trycloudflare.com"
+  "https://given-adams-nails-hamilton.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://regulations-wires-victorian-procedure.trycloudflare.com",
+   "url": "https://given-adams-nails-hamilton.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-15 21:17:50"
+   "atualizado": "2026-12-15 21:24:53"
   }
  },
- "atualizado": "2026-12-15 21:17:50"
+ "atualizado": "2026-12-15 21:24:53"
 }
