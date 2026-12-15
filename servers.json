@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://alliance-austin-evident-session.trycloudflare.com"
+  "https://active-connect-supervisors-fonts.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://alliance-austin-evident-session.trycloudflare.com",
+   "url": "https://active-connect-supervisors-fonts.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-14 03:00:35"
+   "atualizado": "2026-12-15 02:23:35"
   }
  },
- "atualizado": "2026-12-14 03:00:35"
+ "atualizado": "2026-12-15 02:23:35"
 }
