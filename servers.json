@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://given-adams-nails-hamilton.trycloudflare.com"
+  "https://florists-connecticut-jet-index.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://given-adams-nails-hamilton.trycloudflare.com",
+   "url": "https://florists-connecticut-jet-index.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-15 21:24:53"
+   "atualizado": "2026-12-16 02:12:13"
   }
  },
- "atualizado": "2026-12-15 21:24:53"
+ "atualizado": "2026-12-16 02:12:13"
 }
