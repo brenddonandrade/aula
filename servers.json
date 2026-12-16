@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://florists-connecticut-jet-index.trycloudflare.com"
+  "https://aerospace-bumper-stocks-receiving.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://florists-connecticut-jet-index.trycloudflare.com",
+   "url": "https://aerospace-bumper-stocks-receiving.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-16 02:12:13"
+   "atualizado": "2026-12-16 02:20:52"
   }
  },
- "atualizado": "2026-12-16 02:12:13"
+ "atualizado": "2026-12-16 02:20:52"
 }
