@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://newsletter-straight-merit-fraser.trycloudflare.com"
+  "https://stick-gold-caroline-bizarre.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://newsletter-straight-merit-fraser.trycloudflare.com",
+   "url": "https://stick-gold-caroline-bizarre.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-17 01:59:07"
+   "atualizado": "2026-12-17 02:07:53"
   }
  },
- "atualizado": "2026-12-17 01:59:07"
+ "atualizado": "2026-12-17 02:07:53"
 }
