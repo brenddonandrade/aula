@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://peter-matters-opinions-myers.trycloudflare.com"
+  "https://newsletter-straight-merit-fraser.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://peter-matters-opinions-myers.trycloudflare.com",
+   "url": "https://newsletter-straight-merit-fraser.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-17 01:31:10"
+   "atualizado": "2026-12-17 01:59:07"
   }
  },
- "atualizado": "2026-12-17 01:31:10"
+ "atualizado": "2026-12-17 01:59:07"
 }
