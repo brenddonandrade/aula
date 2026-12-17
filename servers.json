@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://stick-gold-caroline-bizarre.trycloudflare.com"
+  "https://aug-tablet-risks-bloggers.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://stick-gold-caroline-bizarre.trycloudflare.com",
+   "url": "https://aug-tablet-risks-bloggers.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-17 02:07:53"
+   "atualizado": "2026-12-17 02:14:59"
   }
  },
- "atualizado": "2026-12-17 02:07:53"
+ "atualizado": "2026-12-17 02:14:59"
 }
