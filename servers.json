@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://generating-indicators-voters-optimal.trycloudflare.com"
+  "https://peter-matters-opinions-myers.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://generating-indicators-voters-optimal.trycloudflare.com",
+   "url": "https://peter-matters-opinions-myers.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-17 01:21:29"
+   "atualizado": "2026-12-17 01:31:10"
   }
  },
- "atualizado": "2026-12-17 01:21:29"
+ "atualizado": "2026-12-17 01:31:10"
 }
