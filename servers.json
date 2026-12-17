@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://aus-prohibited-incentives-lucky.trycloudflare.com"
+  "https://eternal-threats-save-cleared.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://aus-prohibited-incentives-lucky.trycloudflare.com",
+   "url": "https://eternal-threats-save-cleared.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-16 22:00:37"
+   "atualizado": "2026-12-17 00:25:37"
   }
  },
- "atualizado": "2026-12-16 22:00:37"
+ "atualizado": "2026-12-17 00:25:37"
 }
