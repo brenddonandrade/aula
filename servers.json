@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://eternal-threats-save-cleared.trycloudflare.com"
+  "https://sbjct-trance-month-referring.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://eternal-threats-save-cleared.trycloudflare.com",
+   "url": "https://sbjct-trance-month-referring.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-17 00:25:37"
+   "atualizado": "2026-12-17 01:05:33"
   }
  },
- "atualizado": "2026-12-17 00:25:37"
+ "atualizado": "2026-12-17 01:05:33"
 }
