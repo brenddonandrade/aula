@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://activation-sao-throwing-mainly.trycloudflare.com"
+  "https://cached-handhelds-mediterranean-genealogy.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://activation-sao-throwing-mainly.trycloudflare.com",
+   "url": "https://cached-handhelds-mediterranean-genealogy.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-17 01:17:15"
+   "atualizado": "2026-12-17 01:20:12"
   }
  },
- "atualizado": "2026-12-17 01:17:15"
+ "atualizado": "2026-12-17 01:20:12"
 }
