@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://aug-tablet-risks-bloggers.trycloudflare.com"
+  "https://doing-allows-option-sip.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://aug-tablet-risks-bloggers.trycloudflare.com",
+   "url": "https://doing-allows-option-sip.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-17 02:14:59"
+   "atualizado": "2026-12-17 03:00:51"
   }
  },
- "atualizado": "2026-12-17 02:14:59"
+ "atualizado": "2026-12-17 03:00:51"
 }
