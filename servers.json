@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://doing-allows-option-sip.trycloudflare.com"
+  "https://wright-madrid-providence-purse.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://doing-allows-option-sip.trycloudflare.com",
+   "url": "https://wright-madrid-providence-purse.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-17 03:00:51"
+   "atualizado": "2026-12-18 03:00:23"
   }
  },
- "atualizado": "2026-12-17 03:00:51"
+ "atualizado": "2026-12-18 03:00:23"
 }
