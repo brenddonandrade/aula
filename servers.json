@@ -1,13 +1,13 @@
 {
  "servers": [
-  "https://accurately-contributed-cgi-hose.trycloudflare.com"
+  "https://desktops-victor-barriers-zope.trycloudflare.com"
  ],
  "nodes": {
   "casa": {
-   "url": "https://accurately-contributed-cgi-hose.trycloudflare.com",
+   "url": "https://desktops-victor-barriers-zope.trycloudflare.com",
    "priority": 1,
-   "atualizado": "2026-12-18 16:40:56"
+   "atualizado": "2026-12-19 15:49:58"
   }
  },
- "atualizado": "2026-12-18 16:40:56"
+ "atualizado": "2026-12-19 15:49:58"
 }
